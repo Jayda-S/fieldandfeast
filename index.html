@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Field and Feast by Jayda Saenz</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <main>
@@ -14,11 +15,11 @@
         </header>
 
         <nav>  
-            <h2>Main Navigation</h2>
             <ul>
                 <li>About Us</li>
                 <li>Offerings</li>
                 <li>Gallery</li>
+            </ul>
         </nav> 
         
         <section>
@@ -56,43 +57,73 @@
             <p>Experience the elegance and artistry behind Field & Feast through our curated collection of images. From lush fields and handcrafted ingredients to beautifully plated farm-to-table creations, each photo tells the story of our commitment to excellence.</p>
         </section>
 
-        <section>
-            <img srcset="images/tomatoes-200w.jpg 200w,
-                         images/tomatoes-300w.jpg 400w,
-                         images/tomatoes-600w.jpg 800w"
-                 sizes="(max-width: 600px)"
-                 src="images/tomatoes-600w.jpg"
+        <figure>
+            <img 
+            src="images/tomatoes-600w.jpg"
+            srcset="images/tomatoes-200w.jpg 200w,
+                    images/tomatoes-300w.jpg 400w,
+                    images/tomatoes-600w.jpg 800w"
+            sizes="(max-width:600px)"
             alt="Three heirloom tomatoes at peak ripeness hanging off a vine.">
             <p>Heirloom tomatoes at peak ripeness.</p>
-        </section>
+        </figure>
 
-(tomatoes image)
+        <figure>
+            <img 
+            src="images/olive-oil-600w.jpg"
+            srcset="images/olive-oil-200w.jpg 200w,
+                    images/olive-oil-300w.jpg 400w,
+                    images/olive-oil-600w.jpg 800w"
+            sizes="(max-width:600px)"
+            alt="Green olives displayed on a wooden cutting board inside of a wooden bowl with olive oil being poured over them.">
+            <p>Drizzling golden olive oil over fresh harvest.</p>
+        </figure>
 
-(olive-oil image)
-Drizzling golden olive oil over fresh harvest.
+        <figure>
+            <img 
+            src="images/table-setting-600w.jpg"
+            srcset="images/table-setting-200w.jpg 200w,
+                    images/table-setting-300w.jpg 400w,
+                    images/table-setting-600w.jpg 800w"
+                 sizes="(max-width:1200px)"
+            alt="A dinning table arrangement focusing on the center candle surrounded by greenery, drinking glasses, and pumpkins in tins.">
+            <p>Elegant tablescape under the evening sky.</p>
+        </figure>
 
-(table-setting image)
-Elegant tablescape under the evening sky.
+        <figure>
+            <img 
+            src="images/chef-plating-600w.jpg"
+            srcset="images/chef-plating-200w.jpg 200w,
+                    images/chef-plating-300w.jpg 400w,
+                    images/chef-plating-600w.jpg 800w"
+            sizes="(max-width:600px)"
+            alt="A chef within a restaurant kitchen, placing a gourmet sandwich on a dish with precision and care.">
+            <p>Artful plating with seasonal ingredients.</p>
+        </figure>
 
-(chef-plating image)
-Artful plating with seasonal ingredients.
+        <figure>
+            <img 
+            src="images/basket-600w.jpg"
+            srcset="images/basket-200w.jpg 200w,
+                    images/basket-300w.jpg 400w,
+                    images/basket-600w.jpg 800w"
+            sizes="(max-width: 600px)"
+            alt="Four rustic baskets, one filled with fresh onions, and another filled with tomatoes artisan bread, place outside of a store front.">
+            <p>Our monthly basket, curated with care.</p>
+        </figure>   
 
-(basket image)
-Our monthly basket, curated with care.
+        <input type="button" value="View Our Full Gallery">
 
-View Our Full Gallery
+        <footer>
+            <p>123 Estate Lane, Wine Country, CA</p>
+            <p><a href="tel:+5551234567">(555) 123-4567</a></p>
+            <p><a href="mailto:+hello@fieldandfeast.com">hello@fieldandfeast.com</a></p>
 
-    <footer>
-<p>123 Estate Lane, Wine Country, CA</p>
-<tel>(555) 123-4567</tel>
-<mail>hello@fieldandfeast.com</mail>
+            <p><a href="https://www.instagram.com/">Instagram</a></p>
+            <p><a href="https://www.facebook.com/">Facebook</a></p>
 
-<p>Instagram</p>
-<p>Facebook</p>
-
-<small> For educational purposes only.</small>
-    </footer>
-</main>
-
+            <small>For educational purposes only.</small>
+        </footer>
+    </main>
 </body>
 </html>

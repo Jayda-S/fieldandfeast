@@ -1,0 +1,88 @@
+/* CSS by Jayda Saenz */
+
+/* Imported Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* CSS Reset */
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+
+:root {
+    --midnight-blue: #1F2A44;
+    --olive-green: #76885B;
+    --champagne-gold: #E5C185;
+    --linen: #F8F4EC;
+    --dark-charcoal: #2B2B2B;
+    --soft-white: #FAF9F6;
+}
+
+html {
+    background-color: var(--midnight-blue);
+    font-family: 'Playfair Display', sans-serif;
+}
+
+body {
+    text-align: center;
+}
+
+nav, section, figure {
+    background-color: var(--soft-white);
+}
+
+header img {
+    width: 10rem;
+    padding: 1rem;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: var(--soft-white);
+    font-weight: bold;
+}
+
+header p {
+    color: var(--soft-white);
+	font-style: italic;
+    padding: 1rem;
+}
+
+nav {
+    background-color: var(--champagne-gold);
+    display: grid;
+}
+
+nav ul {
+    font-size: 1rem;
+    color: var(--midnight-blue);
+    font-weight: bold;
+}
+
+/* Next step is to figure out how to get the navigation to display horizontally */
