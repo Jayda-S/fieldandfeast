@@ -44,17 +44,34 @@ footer, header, hgroup, menu, nav, section {
     --soft-white: #FAF9F6;
 }
 
+/* GLOBAL STYLES (mobile first/small) */
+
 html {
     background-color: var(--midnight-blue);
     font-family: 'Playfair Display', sans-serif;
 }
 
 body {
+    min-width: 320px;
     text-align: center;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--soft-white);
 }
 
 nav, section, figure {
     background-color: var(--soft-white);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--midnight-blue);
+    width:100%;
+    color: var(--soft-white);
 }
 
 header img {
@@ -62,27 +79,109 @@ header img {
     padding: 1rem;
 }
 
-header h1 {
-    font-size: 3rem;
-    color: var(--soft-white);
-    font-weight: bold;
-}
-
 header p {
     color: var(--soft-white);
 	font-style: italic;
     padding: 1rem;
+    padding-bottom: 1.5rem;
 }
 
 nav {
     background-color: var(--champagne-gold);
-    display: grid;
+    width: 100%;
+    color: var(--midnight-blue);
+    font-weight: bold;
+
 }
 
 nav ul {
-    font-size: 1rem;
-    color: var(--midnight-blue);
-    font-weight: bold;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 10px 0;
+    list-style-type: none;
+    font-size:1.25rem;
 }
 
-/* Next step is to figure out how to get the navigation to display horizontally */
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    width: 100%;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--midnight-blue);
+    text-align: left;
+}
+
+main {
+    margin: 2rem;
+    max-width: 100%;
+}
+
+#welcome {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--champagne-gold);
+    text-align: left;
+}
+
+#offering {
+    text-align: left;
+    border-bottom: 2px solid var(--champagne-gold);
+
+}
+
+#offering h2 {
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+}
+
+#artisanProvisions, #exclusiveDining, #monthlyBasket {
+    margin-bottom: 1rem;
+    background-color: var(--olive-green);
+    color: var(--soft-white);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0px 6px 8px rgba(128, 128, 128, 0.373);
+}
+
+#offering h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding-bottom: 0.5rem;
+}
+
+#galleryIntro {
+    text-align: left;
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+}
+
+#galleryIntro h2 {
+    margin-bottom: 0.5rem;
+}
+
+#gallery{
+    display: grid;
+    grid-template-columns: 0.5fr;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    border-bottom: 2px solid var(--champagne-gold);
+    padding-bottom: 2rem;
+}
+
+#tomatoes {
+    box-shadow: 0px 8px 10px #b0b0b0;
+    margin: 1rem 0 0.5rem 0;
+    border-radius: 10px;
+    font-style: italic;
+    text-align: center;
+    font-size: 11pt;
+}
+
+
+
+
+
